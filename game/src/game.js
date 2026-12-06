@@ -43,6 +43,7 @@
       el('chain').textContent = game.chain.words.length + ' / ' + CHAIN.WIN_CHAIN;
       el('stageNum').textContent = game.chain.stage + ' / ' + CHAIN.STAGE_COUNT;
       el('refresh').textContent = String(game.chain.refreshes);
+      el('refreshBtn').textContent = 'NEW LETTERS (' + game.chain.refreshes + ')';
       el('anchor').textContent = game.chain.anchor || 'ANY';
       el('cometFill').style.width = Math.max(0, Math.min(100, game.comet.distance)) + '%';
       el('wordText').textContent = game.word.map((w) => w.letter).join('');
