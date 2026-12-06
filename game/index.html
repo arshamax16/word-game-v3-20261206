@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORD ORBIT — chain words, save the planet</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene"></canvas>
+  <div id="hud">
+    <div id="topbar">
+      <div class="stat"><span class="label">SCORE</span><span id="score">0</span></div>
+      <div class="stat"><span class="label">CHAIN</span><span id="chain">0 / 15</span></div>
+      <div class="stat"><span class="label">STAGE</span><span id="stageNum">1 / 3</span></div>
+      <div class="stat"><span class="label">REFRESH</span><span id="refresh">3</span></div>
+    </div>
+    <div id="anchorBox">
+      <span class="label">YOUR WORD MUST START WITH</span>
+      <span id="anchor">—</span>
+    </div>
+    <div id="cometBar"><div id="cometFill"></div><span id="cometLabel">COMET</span></div>
+    <div id="wordBar"><span id="wordText"></span><span id="wordHint">click letters or type</span></div>
+    <div id="preview">—</div>
+    <div id="message"></div>
+    <div id="controls">
+      <button id="submitBtn" type="button">LAUNCH ⏎</button>
+      <button id="clearBtn" type="button">CLEAR</button>
+      <button id="refreshBtn" type="button">NEW LETTERS (3)</button>
+    </div>
+    <div id="trail"></div>
+  </div>
+  <div id="overlay">
+    <div id="overlayCard">
+      <h1 id="overlayTitle">WORD ORBIT</h1>
+      <p id="overlayBody"></p>
+      <div id="overlayRules"></div>
+      <button id="overlayBtn" type="button">START</button>
+    </div>
+  </div>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="src/random.js"></script>
+<script src="src/words.js"></script>
+<script src="src/letters.js"></script>
+<script src="src/chain.js"></script>
+<script src="src/comet.js"></script>
+<script src="src/orbit.js"></script>
+<script src="src/input.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
